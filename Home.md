@@ -1,4 +1,4 @@
-Operation-CuckTheCult wiki
+Operation Cuck The Cult wiki
 --------------------------
 
 
